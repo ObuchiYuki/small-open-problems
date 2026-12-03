@@ -3,9 +3,11 @@
 A collection of small, self-contained results. Each one settles a well-defined question: an exact value, a counterexample, an optimality proof, or a correction to the literature. Every entry has its own page with the question and its source, the result, a complete proof, related work, and a standalone `verify.py`.
 
 [![verify](https://github.com/ObuchiYuki/small-open-problems/actions/workflows/verify.yml/badge.svg)](https://github.com/ObuchiYuki/small-open-problems/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24781429.svg)](https://doi.org/10.5281/zenodo.24781429)
 
 **Author:** Yuki Obuchi  
 **First published:** 2026-12-03  
+**DOI:** [10.5281/zenodo.24781429](https://doi.org/10.5281/zenodo.24781429) (all versions; per-version DOIs are listed on Zenodo)  
 **Status:** research notes (not peer-reviewed). See [How these were checked](#how-these-were-checked).
 
 ## Multiplicative complexity over F_2 (number of AND gates; XOR free)
@@ -55,6 +57,8 @@ Some entries have a longer exhaustive mode behind `--full`, described on their p
 ## How to cite
 
 Use GitHub's "Cite this repository" button, or see [CITATION.cff](CITATION.cff). Please name the entry you use.
+
+> Yuki Obuchi. *Small Results in Circuit Complexity and Tensor Rank.* Research notes, 2026. Zenodo. https://doi.org/10.5281/zenodo.24781429
 
 ## License
 
