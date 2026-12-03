@@ -1,0 +1,6 @@
+exhaustive s=1 over F_2, Q=2: min rank(F - M(x)N) = 1, Q(Q-1)/2 = 1  ok
+exhaustive s=1 over F_2, Q=3: min rank(F - M(x)N) = 3, Q(Q-1)/2 = 3  ok
+exhaustive s=1 over F_3, Q=2: min rank(F - M(x)N) = 1, Q(Q-1)/2 = 1  ok
+rank(F - I(x)I) = Q(Q-1)/2 over F_2, F_3, F_5, F_7 for Q = 2..6: True
+random tests (324 cases over F_2, F_3, F_5, Q = 2..6, s = 1..4): bound holds and F - X is injective on W: True
+ALL CHECKS PASSED

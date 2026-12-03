@@ -1,0 +1,4 @@
+__pycache__/
+*.o
+search_c2
+a.out

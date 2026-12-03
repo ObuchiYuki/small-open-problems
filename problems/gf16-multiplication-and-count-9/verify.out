@@ -1,0 +1,37 @@
+[1] 9-AND circuit (two-level Karatsuba + linear reduction) computes GF(16) mult on all 256 points: OK
+[2] (3/4)^6 = 729/4096 = 45.5625/256 > 45/256: an 8-AND circuit would force a C_2 map with >= 46 agreements: OK
+[3] a*b = (affine in a,b) XOR [a=a0][b=b0] for every class (a0,b0): OK
+[4] every affine map agrees with F on <= 31 < 35 points (Walsh bound): OK
+[5] 1800 symmetries with F(g z) = sigma(F z); 10795 spaces split into 15 orbits, sizes [10, 60, 75, 75, 225, 450, 450, 450, 900, 900, 900, 900, 1800, 1800, 1800]: OK
+2D space orbits built in 0.005 sec: 15 orbits (sum=10795), 124 (E,v1)-orbit reps
+  orbit  1/15 (size=  60, a=  1, b=  2): z35+_reps=0, ge46=0 (0.00 s)
+  orbit  2/15 (size=  10, a=  1, b= 12): z35+_reps=0, ge46=0 (0.00 s)
+  orbit  3/15 (size= 225, a=  1, b= 16): z35+_reps=19728, ge46=0 (8.40 s)
+  orbit  4/15 (size=1800, a=  1, b= 18): z35+_reps=48012, ge46=0 (28.43 s)
+  orbit  5/15 (size= 900, a=  1, b= 20): z35+_reps=35004, ge46=0 (45.10 s)
+  orbit  6/15 (size= 450, a=  1, b= 28): z35+_reps=19728, ge46=0 (53.72 s)
+  orbit  7/15 (size= 450, a= 17, b= 34): z35+_reps=0, ge46=0 (53.72 s)
+  orbit  8/15 (size= 900, a= 17, b= 35): z35+_reps=48012, ge46=0 (74.38 s)
+  orbit  9/15 (size=1800, a= 17, b= 36): z35+_reps=48012, ge46=0 (94.55 s)
+  orbit 10/15 (size= 900, a= 17, b= 38): z35+_reps=35004, ge46=0 (112.32 s)
+  orbit 11/15 (size= 900, a= 17, b= 40): z35+_reps=35004, ge46=0 (129.87 s)
+  orbit 12/15 (size=1800, a= 17, b= 44): z35+_reps=48012, ge46=0 (151.22 s)
+  orbit 13/15 (size= 450, a= 17, b= 47): z35+_reps=35004, ge46=0 (167.78 s)
+  orbit 14/15 (size=  75, a= 17, b=204): z35+_reps=0, ge46=0 (167.78 s)
+  orbit 15/15 (size=  75, a= 17, b=205): z35+_reps=19728, ge46=0 (176.46 s)
+Completed 100% exhaustive search over ALL 10,795 2D spaces in 176.46 sec!
+Active orbits with z0>=35: 11 / 15
+global_max_z0 (C1) = 37
+  z0 = 35: quotient reps = 323736, origin-pinned total across 10,795 spaces = 13824468000 (per active space = 1355340)
+  z0 = 36: quotient reps = 50868, origin-pinned total across 10,795 spaces = 2767219200 (per active space = 271296)
+  z0 = 37: quotient reps = 16644, origin-pinned total across 10,795 spaces = 661204800 (per active space = 64824)
+global_max_c2_quad (detected) = 45 (hits_45_from_37_quad = 248304)
+global_max_c2_nest (detected) = 45 (hits_45_from_37_nest = 35592)
+hits_ge46 (ANY C2 with agreement >= 46) = 0
+[6] exhaustive search over all maps with <= 2 AND gates (196 s): no agreement >= 46, OK
+total 201.3 s
+ALL CHECKS PASSED
+real 201.71
+user 178.80
+sys 1.75
+rc=0

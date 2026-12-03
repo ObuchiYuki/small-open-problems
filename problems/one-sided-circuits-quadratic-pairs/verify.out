@@ -1,0 +1,17 @@
+== Part 1: Theorem (one-sided circuits) on random one-sided circuits ==
+ok   one-sided: every b_c(x) equals 2^{-k} for an integer k >= 0 (positive)
+ok   one-sided: b_1 b_2 b_3 >= 4^{-s} at every point, for every triple c1, c2, c1+c2
+ok   |E_x b_c| <= 2^{-L(f_c)} for every output combination of degree <= 2
+ok   L(f1)+L(f2)+L(f1+f2) - 2s <= 0 on all 459 degree<=2 triples (max = 0)
+== Part 2: equality for F_4 multiplication (Karatsuba) and its direct sums ==
+ok   B_2^(+1): ranks of f1, f2, f1+f2 all 4 (nondegenerate), sum L = 6 = 2s with s = 3 one-level gates
+ok   the j = 1 circuit computes F_4 multiplication (coordinates c0, c1)
+ok   B_2^(+2): ranks of f1, f2, f1+f2 all 8 (nondegenerate), sum L = 12 = 2s with s = 6 one-level gates
+ok   B_2^(+3): ranks of f1, f2, f1+f2 all 12 (nondegenerate), sum L = 18 = 2s with s = 9 one-level gates
+== Part 3: the pointwise inequality fails for general circuits ==
+ok   outputs g0+g1+g2, g3+g4 and their sum all have degree <= 2
+     E_x b = 1/8, 9/128, 27/256
+ok   product of average biases = (243/256) * 4^{-5} < 4^{-5}
+ok   this circuit still satisfies sum L = 4 <= 2s = 10 (not a counterexample to the inequality)
+
+ALL CHECKS PASSED

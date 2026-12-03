@@ -1,0 +1,6 @@
+[1] Strassen's 7 AND gates compute 2x2 matrix product over F_2 on all 256 inputs: OK
+[2] nonzero D: 9 of rank 1 (orbit of E11) + 6 of rank 2 (orbit of I) under D -> P D R: OK
+[3] both cases: substitution chains valid, each gives >= 6 ANDs for the 3 outputs in D^perp: OK
+[4] inner product of length 2 needs 2 ANDs (brute force over 1-AND circuits): OK
+total 0.0 s
+ALL CHECKS PASSED

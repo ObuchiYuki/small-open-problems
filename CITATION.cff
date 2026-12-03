@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use one of these results, please cite this collection and name the entry."
+type: software
+title: "Small Results in Circuit Complexity and Tensor Rank"
+abstract: >-
+  A collection of small, self-contained results, each settling a
+  well-defined question: exact multiplicative complexities over F_2
+  (GF(16) multiplication = 9; a computer-free proof that 2x2 matrix
+  multiplication needs 7; <1,2,4> = 8, <1,3,3> = 9; <2,2,c> = 3c+1, below
+  bilinear rank at c = 3), a padding theorem for multiplicative complexity,
+  a counterexample to Theorem 4.5 of Mirwald-Schnorr (1992), one-sided
+  circuits for pairs of quadratic forms, an integer tensor whose border rank
+  increases under reduction mod 2, the falsity of the Jukna-Schnitger
+  min-rank conjecture as stated, a conditional threshold-circuit lower bound
+  for inner product mod 2, and a rank bound for the swap operator. Each entry
+  has a proof and a standalone verifier. Checked by AI models of two
+  families; not peer-reviewed.
+authors:
+  - given-names: Yuki
+    family-names: Obuchi
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/ObuchiYuki/small-open-problems"
+url: "https://github.com/ObuchiYuki/small-open-problems"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - multiplicative complexity
+  - matrix multiplication
+  - quadratic forms
+  - tensor rank
+  - border rank
+  - threshold circuits

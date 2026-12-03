@@ -1,0 +1,4 @@
+C5: mr(A_G) = 3  lin = 2^(n-mr) = 4  opt(A_G) = 5
+explicit solution of size 5 (Definition 1.2): True
+all 64 labelled graphs on 4 vertices: opt(A_G) >= 2^(n - mr(A_G)): True
+ALL CHECKS PASSED

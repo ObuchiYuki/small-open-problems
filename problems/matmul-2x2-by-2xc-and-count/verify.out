@@ -1,0 +1,8 @@
+[1] Rosowski's algorithm over F_2: 3c+1 ANDs compute <2,2,c> on all inputs, c = 1..6: OK
+[2] c = 1: all clean W with dim <= c-1 checked; cases {'a': 0, 'b': 0, 'c1': 0, 'c2': 0}: OK
+[2] c = 2: all clean W with dim <= c-1 checked; cases {'a': 9, 'b': 1, 'c1': 0, 'c2': 6}: OK
+[2] c = 3: all clean W with dim <= c-1 checked; cases {'a': 483, 'b': 43, 'c1': 14, 'c2': 168}: OK
+[2] c = 4: all clean W with dim <= c-1 checked; cases {'a': 78525, 'b': 6161, 'c1': 720, 'c2': 21840}: OK
+[3] (c+1)n + c - 1 at n = 2 equals 3c + 1: OK
+total 60.5 s
+ALL CHECKS PASSED

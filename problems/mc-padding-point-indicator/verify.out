@@ -1,0 +1,12 @@
+== Part 1: the proof of the padding theorem, run as an algorithm ==
+ok   1000 scrambled circuits: each step removes one AND, keeps correctness, and ends with a circuit for f with k - m ANDs
+== Part 2: arithmetic for the unconditional family ==
+ok   number of 8-variable functions with c_and <= 10 is < 2^244 < 2^256 (log2 = 243.00)
+ok   consistent with the Boyar-Peralta-Pochuev bound 2^(k^2+2kn+2k+n+1)
+ok   upper bound M(8) <= 2^4 - 1 + 2^4 - 4 - 1 = 26, so N + 3 <= c_and(F_N) <= N + 25
+ok   growing seeds: excess K_m - m = {8: 2, 9: 6, 10: 13} for m = 8, 9, 10
+ok   K_m >= 2^floor(m/2) - m for 2 <= m <= 40
+== Part 3: the 6-variable seed of the conditional family ==
+ok   seed h has degree 4 and depends on all 6 variables (degree bound gives only 3)
+
+ALL CHECKS PASSED

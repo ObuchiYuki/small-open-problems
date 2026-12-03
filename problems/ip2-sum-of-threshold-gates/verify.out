@@ -1,0 +1,4 @@
+1. H_n = J - 2P for n = 1..5: True
+2. Lemma L on 840 (gate, q) cases (ETHR and THR, n = 2..4): rank L <= q and |supp S| <= N^2/q: True
+3. H_2 = B + Z with rank B <= s q + 1 and |supp Z| <= s N^2/q for the point-indicator representation (s = 6): True
+ALL CHECKS PASSED
