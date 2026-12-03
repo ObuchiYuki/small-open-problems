@@ -1,0 +1,30 @@
+== 1. F_4 + F_4: L = L_1 = 6 ==
+ok   Karatsuba: 3 ANDs compute F_4 multiplication on all 16 inputs (so L, L_1 <= 6)
+ok   ranks of the 15 nonzero elements of the output span: {4: 6, 8: 9}
+ok   over all 255 hyperplane directions and 15 forms, rank drops are {0: 1440, 2: 2385} (only 0 or 2)
+ok   step 3: rank sum after restriction >= 6*2 + 9*6 = 66 > 64 = 8 * (4 products of rank 2)
+ok   (the smallest rank sum actually realized after restriction is 72)
+ok   no space of dimension <= 5 spanned by product classes contains the span: L_1(F_4 + F_4) = 6
+== 2. pairs in 6 variables: L_1 <= 5 ==
+ok   ranks of all 2^15 forms in 6 variables: {0: 1, 2: 651, 4: 18228, 6: 13888}
+ok   every coset of span(z1z2, z3z4, z5z6) contains a form of rank <= 4 (so a pair with a rank-6 element costs <= 3 + 2)
+ok   (5760 second forms make an all-rank-6 pair with z1z2 + z3z4 + z5z6)
+ok   the pair z1z4+z2z5+z3z6, z1z6+z2z4+z2z6+z3z5 has ranks (6,6,6) and a 5-product cover
+== 3. triples with an element of rank 4 ==
+ok   F = z1z2 + z3z4 has rank 4
+ok   F has 10 decompositions F = p + q into two product classes
+ok   every 3-space containing F has, for some decomposition F = p + q, two independent elements in span(p, q) + (<= 2 products): 864 bad vectors for the first decomposition, 0 uncovered spaces
+== 4. triples with all seven nonzero elements of rank 6 ==
+ok   f = z1z2 + z3z4 + z5z6 has 1120 decompositions into three product classes
+ok   3-spaces through f enumerated: 44731051 (Gaussian binomial [14 choose 2]_2 = 44731051)
+ok   all-rank-6 3-spaces through f: 222720 (expected 222720)  [1 s]
+     decomposition 1: 27456 spaces left
+     decomposition 2: 5712 spaces left
+     decomposition 3: 1656 spaces left
+     decomposition 4: 864 spaces left
+     decomposition 5: 288 spaces left
+     decomposition 6: 288 spaces left
+     decomposition 7: 0 spaces left
+ok   every all-rank-6 3-space through f lies in pa, pb, pc + 3 more product classes for one of the first 7 decompositions  [4 s]
+total 6.1 s
+ALL CHECKS PASSED

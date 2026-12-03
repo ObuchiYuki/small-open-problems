@@ -1,0 +1,35 @@
+== F5 (6 variables, 5 outputs) ==
+ok   closed forms of f4, f5 match the circuit
+ok   all five outputs have degree 2
+ok   gate degrees (2, 2, 2, 3, 3, 3)
+ok   dim W(F5) = 5
+ok   ranks of the 31 nonzero elements of W(F5): {2: 3, 4: 16, 6: 12}
+ok   the rank-2 elements of W(F5) are exactly g1, g2, g3 (T has dimension 3, codimension 2)
+ok   651 product classes in 6 variables
+ok   qMC(F5) > 6
+ok   qMC(F5) <= 7 (explicit 7-product cover)
+== F' (8 variables) ==
+ok   F' outputs have degree 2 (7-AND circuit: MC(F') <= 7)
+ok   dim W(F') = 5
+ok   ranks of the 31 nonzero elements of W(F'): {4: 12, 6: 13, 8: 6} (no rank <= 2)
+ok   10795 product classes in 8 variables
+ok   no product in W(F'); products per coset {1: 10590, 2: 87, 3: 9, 4: 1}
+ok   qMC(F') > 7
+ok   qMC(F') <= 8 (lifted 7-cover plus y1*y2)
+ok   control: the same search gives qMC = 7 for F5 placed in 8 variables
+== tools of the proofs ==
+ok   n = 4: minimum weight by rank {0: 0, 2: 4, 4: 6} (rank >= 4 gives >= 3*2^(n-3))
+ok   n = 5: minimum weight by rank {0: 0, 2: 8, 4: 12} (rank >= 4 gives >= 3*2^(n-3))
+ok   n = 6: minimum weight by rank {0: 0, 2: 16, 4: 24, 6: 28} (rank >= 4 gives >= 3*2^(n-3))
+ok   product lemma, n = 3: 8320 ordered pairs with deg(ab) <= 2, 0 failures
+ok   product lemma, n = 4: 194560 ordered pairs with deg(ab) <= 2, 0 failures
+ok   sublemma (three rank-<=2 forms summing to rank >= 4), n = 4: 3360 triples, 0 failures
+ok   sublemma (three rank-<=2 forms summing to rank >= 4), n = 5: 520800 triples, 0 failures
+ok   Lemma 1 on 4+4 variables: 70 pure products for M = 0, 15 per rank-1 M (225), 1 per rank-2 M (7350), supports as stated
+ok   key-lemma shadow, 4+4, 100000 random pairs: 82603 triples, rank(sigma1)=4: 6784, rank(sigma2)=4: 6594, both: 0
+ok   key-lemma shadow, 4+4, all pairs: 48254745 triples, 3906840, 3906840, both 0
+== direct sums ==
+ok   qMC(F5 + F5) <= 14 (two disjoint 7-covers)
+ok   W(F5 + F5): 6 nonzero elements of rank <= 2, spanning dimension 6 (codimension 4)
+total 56.4 s
+ALL CHECKS PASSED

@@ -1,0 +1,19 @@
+ok   #{XY = 0} = 58 (expected 58)
+ok   #{XY = (x11*y11, 0, 0, 0)} = 63 (expected 63)
+ok   output polynomials equal the matrix product on all 256 inputs
+ok   polar ranks of c.MM, c != 0: {4: 9, 8: 6} (expected {4: 9, 8: 6})
+ok   Walsh maximum of every c.MM equals 2^(8 - rank/2)
+ok   Fourier cap for affine maps = 58/256 (expected 58)
+ok   distinct product classes (2-planes of linear forms) = 10795 (expected 10795)
+ok   sampled product classes have polar rank 2
+ok   max of the Fourier cap over all 161925 (plane, U != 0) = 63/256 at (8, 1)
+ok   the maximum is attained by the plane span{x11, y11} on output (XY)_11
+ok   top cap values (value: #pairs) [(63, 216), (61, 432), (59, 1368), (58, 198)]
+ok   bias bound 2^(8 - rank/2) equals the Walsh maximum on 300 sampled forms of the search
+ok   300 random one-AND circuits: best agreement 31 <= 63
+ok   zeta equals alpha*beta exactly off the excluded cell (alpha, beta) = (e1, e2)
+ok   (3/4)^4 = 81/256 > 63/256, so no exact circuit has <= 5 ANDs
+ok   (3/4)^5 = 243/1024 > 58/256: the affine value alone already gives >= 6
+ok   neither value excludes 6 ANDs
+total 5.8 s
+ALL CHECKS PASSED

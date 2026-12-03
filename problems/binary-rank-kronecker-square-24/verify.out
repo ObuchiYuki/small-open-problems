@@ -1,0 +1,13 @@
+A5 (x) A5: shape 25x25, 225 ones; explicit partition into 24 rectangles is exact: True
+checker rejects an out-of-range rectangle: True
+fooling set of size 16 (pairwise fooling, all in full columns: True)
+K = 24 control: unsplit CNF (12000 vars, 95116 clauses) satisfied by the witness: True; case z = 5: True
+K = 23, case z = 0: 11500 vars, 88423 clauses, sha256 6bf82e7cefe6405b... matches checked CNF: True
+K = 23, case z = 1: 11500 vars, 88213 clauses, sha256 2cdd4acab54d2d94... matches checked CNF: True
+K = 23, case z = 2: 11500 vars, 88228 clauses, sha256 a58c1575fad13f3b... matches checked CNF: True
+K = 23, case z = 3: 11500 vars, 88243 clauses, sha256 93a658bac1ba58af... matches checked CNF: True
+K = 23, case z = 4: 11500 vars, 88258 clauses, sha256 894f02759bac1b4b... matches checked CNF: True
+K = 23, case z = 5: 11500 vars, 88273 clauses, sha256 e791798f45e87fd2... matches checked CNF: True
+K = 23, case z = 6: 11500 vars, 88288 clauses, sha256 f2d79913833f0679... matches checked CNF: True
+K = 23, case z = 7: 11500 vars, 88528 clauses, sha256 733f0d1688164d66... matches checked CNF: True
+ALL CHECKS PASSED

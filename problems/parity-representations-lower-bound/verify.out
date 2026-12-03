@@ -1,0 +1,8 @@
+1. 7 skew-symmetric, orthogonal, pairwise anticommuting 8x8 integer matrices: True
+2. sign rules on all 128 subsets / 16384 ordered pairs, failures: 0
+3. |Z_0(t)| formula and >= 2^(t-3) for t = 3..30: True ; Hurwitz-Radon rho(2^r) >= 2r: True
+4. Z_0(7): 36 sets, D = 36, 17 odd pairs with product 3/5; valid representation: True; identity failures: 0
+   control: A = {0,1} (size 2), B = {0,2,3,4} (size 4), product 3/5: identity fails: True
+5. Lemma 2 on the [8, 36, 288] formula: 2G + 2G^beta = 4 * wire, failures: 0
+6. (sqrt5-1)/2 = 0.6180339887499, H(1/4) = 0.8112781244591; 0.618 < gamma0 and H(1/4) > 0.811: True
+ALL CHECKS PASSED

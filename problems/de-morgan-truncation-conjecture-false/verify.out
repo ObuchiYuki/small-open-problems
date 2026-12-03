@@ -1,0 +1,18 @@
+1. Lambda(F_{1,1}, top tree of or gates) = 6   (n = 6, s = 6)
+1. Lambda(F_{1,2}, top tree of or gates) = 8   (n = 8, s = 12)
+1. Lambda(F_{1,2}, top tree of and gates) = 8   (n = 8, s = 12)
+2. Claim 2 induction step and base, exact in Q(sqrt5): True
+   d = 1: min over all 16 taggings of E[L] = (1-phi)(4phi)^d exactly: True
+   d = 2: min over all 65536 taggings (distinct subtree triples) of E[L] = (1-phi)(4phi)^d exactly: True
+   recurrence equals the direct sum over the 16 inputs for all taggings of T_1: True
+3. Claim 3 bound alone first beats sqrt(n s) at d = 7, k = 19016
+   k = 4^d: lower bound on Lambda^2/(n s) = 3.37, 234, 1.12e+06 at d = 10, 20, 40 (grows like (6-2sqrt5)^d)
+   with Claim 4 at d = 3, k = 930: n = 1924, s = 61380, Lambda >= 10868, Lambda^2 = 118113424 > n s = 118095120: True
+4. exact v_mu(T_1) = 19/16, v_mu(T_2) = 57/16 (all taggings)
+   the Claim 4 constant fails at d = 1, 2: True, True
+   grid t = 1: front size 6, min (e0+e1) = 5089/6000, points of S_1 not dominated by S_0: 4
+   grid t = 2: front size 57, min (e0+e1) = 5451/6000, points of S_2 not dominated by S_1: 35
+   grid t = 3: front size 440, min (e0+e1) = 5841/6000, points of S_3 not dominated by S_2: 48
+   grid t = 4: front size 2078, min (e0+e1) = 6191/6000, points of S_4 not dominated by S_3: 0
+   => S_4 is dominated by S_3, so v_mu(T_d) >= (5841/12000)(14/5)^d for all d >= 3
+ALL CHECKS PASSED

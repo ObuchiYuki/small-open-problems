@@ -1,0 +1,10 @@
+n = 2: sum of 2 rank-one tensors = t^1 per_2 + O(t^2): True
+n = 3: sum of 4 rank-one tensors = t^2 per_3 + O(t^3): True
+n = 4: sum of 8 rank-one tensors = t^3 per_4 + O(t^4): True
+n = 5: sum of 16 rank-one tensors = t^4 per_5 + O(t^5): True
+n = 6: sum of 32 rank-one tensors = t^5 per_6 + O(t^6): True
+n = 3: flattening 9 x 9, rank over F_2 = 8 (weight blocks), 8 (direct); rank-one samples [2], rho = 2; border rank >= 4, <= 4
+n = 4: flattening 96 x 96, rank over F_2 = 70 (weight blocks), 70 (direct); rank-one samples [9], rho = 9; border rank >= 8, <= 8
+n = 5: flattening 2500 x 2500, rank over F_2 = 1426 (weight blocks), 1426 (direct); rank-one samples [96], rho = 96; border rank >= 15, <= 16
+n = 6: flattening 162000 x 162000, rank over F_2 = 70692 (weight blocks); rho = 2500; border rank >= 29, <= 32
+ALL CHECKS PASSED
