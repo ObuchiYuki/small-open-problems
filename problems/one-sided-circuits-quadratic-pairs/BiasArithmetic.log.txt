@@ -1,0 +1,6 @@
+﻿파일: BiasArithmetic.lean
+종료코드: 0
+걸린시간(초): 3.1
+--- 출력 ---
+'bias_arithmetic' does not depend on any axioms
+
