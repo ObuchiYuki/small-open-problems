@@ -74,6 +74,8 @@ What the script checks:
 
 The condition "b is linear on U" is not imposed in step 3. Dropping it can only enlarge the set of g, so a count of 0 remains valid.
 
+**Lean formalization (external contribution).** [ANIMA Research](https://github.com/animaresearch) contributed the AI-assisted Lean 4 formalization of the six-variable example in [PR #1](https://github.com/ObuchiYuki/small-open-problems/pull/1). See [PencilSix.lean](PencilSix.lean) and [VERIFICATION.md](VERIFICATION.md) for the exact level-one lower and upper bounds and the contributor's reported kernel output. Independent finite checks reproduced the derivative digest and the five-product witness. This formalization concerns part (a)'s six-variable example only, not the infinite family or Theorem 4.6.
+
 ## Prior and related work
 
 - The theorems corrected here: Mirwald–Schnorr 1992, Theorems 4.5 and 4.6. The paragraph after Corollary 5.4, at the end of the paper, repeats the claim that (3/4)n is the maximum. Their Theorem 5.3 (p. 327) gives the counting bound used above, so the paper is internally inconsistent at n = 6.
