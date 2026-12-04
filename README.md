@@ -62,6 +62,10 @@ for d in problems/*/; do (cd "$d" && python3 verify.py) || echo "FAILED: $d"; do
 
 Some entries have a longer exhaustive mode behind `--full`, described on their pages. For GF(16), the exhaustive search is a small C program that `verify.py --full` compiles and runs, in about 3 minutes.
 
+## Acknowledgments
+
+We gratefully acknowledge [ANIMA Research (@animaresearch)](https://github.com/animaresearch) for contributing an AI-assisted Lean 4 formalization of the exact level-one complexity of the six-variable quadratic pair in the [Mirwald–Schnorr entry](problems/mirwald-schnorr-pairs-theorems/). Their directional-derivative proof of the lower bound and verification of the five-product construction provide an independent formal treatment of this counterexample ([PR #1](https://github.com/ObuchiYuki/small-open-problems/pull/1)).
+
 ## How to cite
 
 Use GitHub's "Cite this repository" button, or see [CITATION.cff](CITATION.cff). Please name the entry you use.
