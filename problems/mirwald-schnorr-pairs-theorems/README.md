@@ -83,6 +83,10 @@ The condition "b is linear on U" is not imposed in step 3. Dropping it can only 
 - Nothing here contradicts the true value of the maximum for small n. The checks found that the formula ⌊3n/4⌋ gives the correct maximum for n ≤ 5 and n = 7 (values 1, 2, 3, 3, 5), and that the true value at n = 6 is 5. Those values are not reproduced by this script.
 - We make no claim to priority.
 
+## Acknowledgments
+
+We thank [ANIMA Research (@animaresearch)](https://github.com/animaresearch) for independently formalizing both bounds for the six-variable counterexample in Lean 4 ([PR #1](https://github.com/ObuchiYuki/small-open-problems/pull/1)). We particularly appreciate their rank-free directional-derivative proof of the lower bound and their verification of the five-product construction. This contribution concerns the exact level-one complexity of the six-variable example in part (a).
+
 ## Check status
 
 Checked by AI models of two different families (same-family adversarial check and cross-family check); not peer-reviewed; no human has reviewed it. The checkers read the original pages as page images (pp. 313–314 and 322–324, plus p. 327 for Theorem 5.3). Pencil A (8 variables) was verified by two independent implementations during the checks and is not re-verified by this script.
