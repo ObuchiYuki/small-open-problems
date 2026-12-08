@@ -1,0 +1,20 @@
+Part 1: exact corr_2 of the equality examples
+ok   n=3: corr_2(x1x2x3) = 3/4 = (3/4)^(MC-1), MC = 2
+ok   n=6: corr_2(x1x2x3) = 3/4 = (3/4)^(MC-1), MC = 2
+ok   (x1x2+x3)(x4x5+x6) has degree 4, so MC >= 3; three ANDs compute it, so MC = 3
+ok   corr_2((x1x2+x3)(x4x5+x6)) = 9/16 = (3/4)^(MC-1)
+ok   the value 9/16 is attained by q = x3x6 (plus an affine function)
+ok   corr_2(x1x2x3 + x4x5) = 3/4; circuit with a = 3, a_top = 2 gives equality (3/4)^(3-2)
+ok   corr_2(x1x2 + x3x4) = 1; circuit with a = 2, a_top = 2 gives equality (3/4)^0
+Part 1b: the equality circuits, a and a_top computed from the DAG
+ok   x1x2x3: a = 2, a_top = 1, corr_2 = 3/4 = (3/4)^(a - a_top)
+ok   (x1x2+x3)(x4x5+x6): a = 3, a_top = 1, corr_2 = 9/16 = (3/4)^(a - a_top)
+ok   x1x2x3+x4x5: a = 3, a_top = 2, corr_2 = 3/4 = (3/4)^(a - a_top)
+ok   x1x2+x3x4: a = 2, a_top = 2, corr_2 = 1 = (3/4)^(a - a_top)
+Part 2: the proof as an algorithm on random B_2 circuits
+ok   950 random circuits (n = 3..6): every step of both walks verified, corr_2(f) >= |D|/2^n >= (3/4)^(a - a_top); equality in 694 circuits
+Part 3: the base 3/4 is best possible for the refined bound
+ok   corr_2(x1x2x3) = 3/4 < beta^(MC-1) for beta = 3/4 + 10^-6
+ok   corr_2((x1x2+x3)(x4x5+x6)) = 9/16 < beta^(MC-1)
+
+all checks passed

@@ -1,6 +1,6 @@
 # Small Results in Circuit Complexity and Tensor Rank
 
-A collection of small, self-contained results (18 entries). Each one settles a well-defined question: an exact value, a counterexample, an optimality proof, or a correction to the literature. Every entry has its own page with the question and its source, the result, a complete proof, related work, and a standalone `verify.py`.
+A collection of small, self-contained results (23 entries). Each one settles a well-defined question: an exact value, a counterexample, an optimality proof, or a correction to the literature. Every entry has its own page with the question and its source, the result, a complete proof, related work, and a standalone `verify.py`.
 
 [![verify](https://github.com/ObuchiYuki/small-open-problems/actions/workflows/verify.yml/badge.svg)](https://github.com/ObuchiYuki/small-open-problems/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24781429.svg)](https://doi.org/10.5281/zenodo.24781429)
@@ -20,6 +20,8 @@ A collection of small, self-contained results (18 entries). Each one settles a w
 | [matmul-2x2-by-2xc-and-count](problems/matmul-2x2-by-2xc-and-count/) | ⟨2,2,c⟩ = **3c+1** for every c, so ⟨2,2,3⟩ = 10, **below its bilinear rank 11** | Entry "8 to 11" in the same table, and its remark that no format is known with MC below bilinear rank |
 | [matmul-2x2-agreement-one-and-gate](problems/matmul-2x2-agreement-one-and-gate/) | Best agreement of 2×2 matrix multiplication over F_2: **58/256** with affine maps, **63/256** with one-AND circuits | A natural question (no external source found) |
 | [mc-padding-point-indicator](problems/mc-padding-point-indicator/) | Padding theorem c_∧(f ⊕ 1_{x*}·y_1⋯y_m) ≥ c_∧(f) + m; an explicit polynomial-time family with MC ≥ N + 3 | Remarks (Boyar–Find; Kojevnikov–Kulikov) that no concrete function with MC above n − 1 is known |
+| [and-minimal-not-size-minimal](problems/and-minimal-not-size-minimal/) | f = abd+ac+b+c: every circuit with 2 AND gates has ≥ 5 gates, while 4 gates suffice with 3 ANDs; a quadratic family with gap ≥ p − 4 | The Boyar–Peralta two-step (AND-first) hypothesis; remark of Courtois–Hulme–Mourouzis |
+| [multiplicative-complexity-quadratic-correlation](problems/multiplicative-complexity-quadratic-correlation/) | corr_2(f) ≥ (3/4)^{MC(f)}, and (3/4)^{MC(f)−1} for non-affine f, tight | Quadratic analogue of Boyar–Find–Peralta, Corollary 1 |
 
 ## Quadratic forms over F_2
 
@@ -43,11 +45,20 @@ A collection of small, self-contained results (18 entries). Each one settles a w
 | [parity-representations-lower-bound](problems/parity-representations-lower-bound/) | Conditional on OpenAI's Corollary 6.2: liminf log2 D_F(t)/t ≥ (√5−1)/2 in every characteristic ≠ 2 | Hrubeš (CCC 2024) Problem 1: answer "no" |
 | [de-morgan-truncation-conjecture-false](problems/de-morgan-truncation-conjecture-false/) | An explicit family refutes Λ(F) ≤ C√(n·s) for De Morgan formulas | Our own working conjecture, stated as a standalone question |
 
+## Reversible circuits, decision trees, and cancellation
+
+| Entry | Result | Question it answers |
+| :--- | :--- | :--- |
+| [toffoli-count-multi-controlled-not](problems/toffoli-count-multi-controlled-not/) | C^k NOT needs **2k − 3** Toffoli gates with any number of clean or dirty ancillas (NOT/CNOT/SWAP free, no measurement), matching known constructions | Khattar–Gidney's "optimal Toffoli count (2n − 3)", stated without proof |
+| [parity-decision-tree-xor-additivity](problems/parity-decision-tree-xor-additivity/) | Parity decision tree depth of f ⊕ g can be about 3/4 of D_⊕(f) + D_⊕(g) (cubics); it is exactly additive if one side has degree ≤ 2 | Worst-case analogue of O'Donnell–Wright–Zhao–Sun–Tan 2014, Section 6; related to Besselman et al. (CCC 2025), Section 1.4 (not answered) |
+| [rectangle-free-single-point-circuits](problems/rectangle-free-single-point-circuits/) | (s + m)(1 + d̄) > \|A\|/e for circuits with single-point responses of a rectangle-free matrix A (d̄ = average exposure); PG(2,q): s = Ω(n^{3/2−δ}) if d̄ = O(n^δ) | Quantifying cancellation between OR and XOR circuits (no external source found) |
+
 ## How these were checked
 
 - The derivations were developed with AI assistance (Claude by Anthropic).
 - Each result was checked by AI models of two different families: an adversarial check by a model of the same family, and a cross-family check by Gemini (Google).
 - Entries added in v1.1 (the seven listed in the release notes) were checked instead by an independent referee from a third family, ChatGPT (OpenAI), who re-ran and re-implemented the computations; each entry page states its own check.
+- Entries added in v1.2 (the five listed in the release notes) were checked by a same-family adversarial check and a cross-family check by Gemini, as stated on each page.
 - Parts that passed only one family were left out; each entry says what was dropped.
 - No human has reviewed any of it, and none of it is peer-reviewed.
 - Each entry gives the source of the question it answers. Where someone published part of a result first, the entry says so. In our searches we found no earlier statement of the results presented as new here, but we do not claim priority.

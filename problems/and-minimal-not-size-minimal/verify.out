@@ -1,0 +1,21 @@
+== Part 1: f_D = abd + ac + b + c ==
+ok   circuit with 2 AND-type and 3 XOR-type gates computes f_D
+ok   circuit with 3 AND-type and 1 XOR-type gate computes f_D
+ok   deg f_D = 3, so MC(f_D) >= 2; with the first circuit MC(f_D) = 2
+ok   no circuit with at most 3 gates computes f_D: s(f_D) = 4
+ok   no circuit with <= 2 AND-type and <= 2 XOR-type gates computes f_D: X(f_D, 2) = 3
+     so S_and(f_D) = 2 + 3 = 5 > 4 = s(f_D)
+== Part 2: small functions ==
+ok   every function of 3 variables has a circuit with <= 5 gates
+ok   every function of 3 variables has a size-minimal circuit with MC(f) AND-type gates (MC certified: lower bound by degree or rank, attained by that circuit)
+ok   every function of 4 variables with s <= 3 (1500 classes up to complement) has a size-minimal circuit with MC(f) AND-type gates
+== Part 3: the family f_p ==
+ok   p = 3: circuits (AND 2, XOR 5) and (AND 3, XOR 5) compute f_p, rank 4; sizes 7 vs 8
+ok   p = 4: circuits (AND 3, XOR 8) and (AND 4, XOR 7) compute f_p, rank 6; sizes 11 vs 11
+ok   p = 5: circuits (AND 4, XOR 11) and (AND 5, XOR 9) compute f_p, rank 8; sizes 15 vs 14
+ok   p = 6: circuits (AND 5, XOR 14) and (AND 6, XOR 11) compute f_p, rank 10; sizes 19 vs 17
+ok   p = 7: circuits (AND 6, XOR 17) and (AND 7, XOR 13) compute f_p; sizes 23 vs 20
+ok   p = 8: circuits (AND 7, XOR 20) and (AND 8, XOR 15) compute f_p; sizes 27 vs 23
+ok   p = 9: circuits (AND 8, XOR 23) and (AND 9, XOR 17) compute f_p; sizes 31 vs 26
+
+ALL CHECKS PASSED

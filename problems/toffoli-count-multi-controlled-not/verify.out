@@ -1,0 +1,28 @@
+== Part 1: upper-bound circuits ==
+ok   ladder: C^2 NOT with 0 clean ancillas and 1 = 2k-3 Toffolis
+ok   ladder: C^3 NOT with 1 clean ancillas and 3 = 2k-3 Toffolis
+ok   ladder: C^4 NOT with 2 clean ancillas and 5 = 2k-3 Toffolis
+ok   ladder: C^5 NOT with 3 clean ancillas and 7 = 2k-3 Toffolis
+ok   ladder: C^6 NOT with 4 clean ancillas and 9 = 2k-3 Toffolis
+ok   ladder: C^7 NOT with 5 clean ancillas and 11 = 2k-3 Toffolis
+ok   ladder: C^8 NOT with 6 clean ancillas and 13 = 2k-3 Toffolis
+ok   ladder: C^9 NOT with 7 clean ancillas and 15 = 2k-3 Toffolis
+ok   ladder: C^10 NOT with 8 clean ancillas and 17 = 2k-3 Toffolis
+ok   C^4 NOT with 1 clean ancilla and 5 = 2k-3 Toffolis
+== Part 2: the hypotheses ==
+ok   garbage allowed: C^3 NOT with 2 < 2k-3 Toffolis (ancillas not restored)
+ok   garbage allowed: C^4 NOT with 3 < 2k-3 Toffolis (ancillas not restored)
+ok   garbage allowed: C^5 NOT with 4 < 2k-3 Toffolis (ancillas not restored)
+ok   garbage allowed: C^6 NOT with 5 < 2k-3 Toffolis (ancillas not restored)
+ok   garbage allowed: C^7 NOT with 6 < 2k-3 Toffolis (ancillas not restored)
+ok   garbage allowed: C^8 NOT with 7 < 2k-3 Toffolis (ancillas not restored)
+ok   r = 4 lines: NOT, CNOT, SWAP, Toffoli are even, C^3 NOT is odd (no ancilla: impossible)
+ok   r = 5 lines: NOT, CNOT, SWAP, Toffoli are even, C^4 NOT is odd (no ancilla: impossible)
+ok   r = 6 lines: NOT, CNOT, SWAP, Toffoli are even, C^5 NOT is odd (no ancilla: impossible)
+== Part 3: exhaustive search in the proof's state graph ==
+ok   k = 2: A o pi is the target state span(1, x, y + x_1..x_k)
+ok   k = 2: the target is one move from A (distance 1 = 2k-3)
+ok   k = 3: A o pi is the target state span(1, x, y + x_1..x_k)
+ok   k = 3: 141 states at distance <= 1 from A, none at distance <= 1 from the target: distance >= 3 = 2k-3 for every number of ancillas
+
+ALL CHECKS PASSED

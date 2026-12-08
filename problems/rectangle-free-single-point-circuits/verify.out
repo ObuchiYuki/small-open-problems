@@ -1,0 +1,21 @@
+Part 1: projective planes
+ok   PG(2,2): n = m = 7, rectangle-free, |A| = n(q+1) = 21 > n^(3/2)
+ok   PG(2,3): n = m = 13, rectangle-free, |A| = n(q+1) = 52 > n^(3/2)
+ok   PG(2,5): n = m = 31, rectangle-free, |A| = n(q+1) = 186 > n^(3/2)
+ok   PG(2,7): n = m = 57, rectangle-free, |A| = n(q+1) = 456 > n^(3/2)
+ok   naive OR circuit for PG(2,2) (equality s_2 + m = |A| at p = 1): n=7, s=14, s_2=14, m=7, |A|=21, dbar=0, max_p rhs=21 <= s_2+m=21, all 2^n masks
+ok   naive OR circuit for PG(2,3) (equality s_2 + m = |A| at p = 1): n=13, s=39, s_2=39, m=13, |A|=52, dbar=0, max_p rhs=52 <= s_2+m=52, all 2^n masks
+Part 1b: a circuit that beats the cancellation-free bound
+ok   13 XOR gates compute the Fano lines; s + m = 20 < |A| = 21, below the bound |A| - m that every circuit with dbar = 0 obeys
+ok   13-gate Fano XOR circuit: n=7, s=13, s_2=13, m=7, |A|=21, dbar=25/21, max_p rhs=12 <= s_2+m=20, all 2^n masks
+Part 2: random circuits (all 1- and 2-input gates, cancellation allowed)
+ok   1500 random rectangle-free circuits (n = 4..8): both inequalities and the per-mask form hold (all masks for n <= 6); largest dbar seen = 25/18
+Part 3: the rectangle-free hypothesis is needed (J_n - I_n)
+     n=7: s+m=20, |A|=42, dbar=1, p=1/2 rhs=21/2, p-form fails: False, average form fails: False
+     n=13: s+m=38, |A|=156, dbar=1, p=1/2 rhs=39, p-form fails: True, average form fails: False
+ok   n = 13: the p-form fails without the hypothesis
+     n=17: s+m=50, |A|=272, dbar=1, p=1/2 rhs=68, p-form fails: True, average form fails: True
+ok   n = 17: both forms fail without the hypothesis
+     n=20: s+m=59, |A|=380, dbar=1, p=1/2 rhs=95, p-form fails: True, average form fails: True
+
+all checks passed
