@@ -1,0 +1,6 @@
+﻿파일: Bias1.lean
+종료코드: 0
+걸린시간(초): 101.8
+--- 출력 ---
+'exact_sum' depends on axioms: [propext]
+
